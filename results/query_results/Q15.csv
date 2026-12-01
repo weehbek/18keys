@@ -1,0 +1,11 @@
+﻿role,status,registrations
+attendee,attended,515
+attendee,cancelled,123
+attendee,no_show,56
+attendee,confirmed,52
+speaker,attended,50
+speaker,confirmed,5
+speaker,cancelled,1
+volunteer,attended,49
+volunteer,confirmed,7
+volunteer,cancelled,5

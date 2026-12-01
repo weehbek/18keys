@@ -1,0 +1,16 @@
+﻿table_name,row_count
+event_categories,10
+venues,12
+halls,31
+employees,30
+events,40
+ticket_types,133
+participants,250
+registrations,863
+tickets,746
+payments,746
+sponsors,25
+event_sponsors,72
+event_expenses,186
+event_staff,155
+feedback,282

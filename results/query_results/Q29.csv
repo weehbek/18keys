@@ -1,0 +1,24 @@
+﻿participant,type_name,discount_percent,price_paid,payment_status,registration_status
+Балтабаева Балнұр,VIP,0,81000.00,paid,attended
+Орынбаева Меруерт,VIP,0,81000.00,paid,attended
+Сағынова Інжу,VIP,0,81000.00,paid,attended
+Ыдырысов Ержан,VIP,0,81000.00,paid,no_show
+Аманов Алихан,Standard,0,27000.00,refunded,cancelled
+Байжанов Асқар,Standard,0,27000.00,paid,attended
+Балтабаев Ерасыл,Standard,0,27000.00,paid,attended
+Бейсенов Ерасыл,Standard,0,27000.00,paid,attended
+Бейсенов Нұрлан,Standard,0,27000.00,paid,attended
+Дүйсенова Дильназ,Standard,0,27000.00,paid,attended
+Есенова Гүлназ,Standard,0,27000.00,paid,attended
+Қайратов Ислам,Standard,0,27000.00,refunded,cancelled
+Мақсатова Аяулым,Standard,0,27000.00,paid,attended
+Мамырова Медина,Standard,0,27000.00,refunded,cancelled
+Мұратова Әсем,Standard,0,27000.00,refunded,cancelled
+Сейітов Ерлан,Standard,0,27000.00,paid,no_show
+Бақытова Аружан,Student,0,13500.00,refunded,cancelled
+Ермекова Айша,Student,0,13500.00,paid,attended
+Ермекова Медина,Student,0,13500.00,paid,attended
+Садықова Дильназ,Student,0,13500.00,paid,attended
+Сейітов Рауан,Student,0,13500.00,paid,attended
+Тұрсынов Ерасыл,Student,0,13500.00,paid,attended
+Ыдырысов Рауан,Student,0,13500.00,paid,attended

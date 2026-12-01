@@ -1,0 +1,16 @@
+﻿event_name,capacity,tickets_sold,fill_percent,fill_level
+Сату шеберлігі тренингі,40,19,47.5,Жоғары
+Python үшін семинар,50,22,44.0,Жоғары
+Көшбасшылық тренингі,50,20,40.0,Жоғары
+Қаржылық сауаттылық тренингі,50,13,26.0,Орташа
+Qazaq Startup Forum,160,24,15.0,Орташа
+Tech Steppe Conference 2026,130,18,13.8,Төмен
+AI in Business Conference,160,20,12.5,Төмен
+Kids Science Festival,180,22,12.2,Төмен
+Data Analytics Семинары,60,7,11.7,Төмен
+Auto Show Astana,180,20,11.1,Төмен
+Көктем этнофестивалі,280,30,10.7,Төмен
+Тау марафоны,180,19,10.6,Төмен
+GameDev Jam,160,16,10.0,Төмен
+HR Conference Central Asia,210,21,10.0,Төмен
+Women in Business Forum,180,18,10.0,Төмен
